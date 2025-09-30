@@ -4,9 +4,10 @@ interface PillProp {
   filter: string;
   isActive?: boolean; 
   onClick?: () => void; 
+  clx?: string
 }
 
-const Pill = ({ filter, isActive = false, onClick }: PillProp) => {
+const Pill = ({ filter, isActive = false, onClick, clx }: PillProp) => {
   return (
     <button
       onClick={onClick}
@@ -15,7 +16,7 @@ const Pill = ({ filter, isActive = false, onClick }: PillProp) => {
           isActive
             ? "bg-green-500 text-white border-green-500"
             : "bg-white text-black border-zinc-400 hover:border-green-500 hover:text-green-500"
-        }`}
+        } ${clx}`}
     >
       {filter}
     </button>
