@@ -366,3 +366,5 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
 ];
 
 export const HERO_BACKGROUND = "/hero.png"
+
+export const LISTINGFILTER = ['Top Villa', 'Self Checking', 'Free schedule', 'Instant Book', 'Pet friendly']
