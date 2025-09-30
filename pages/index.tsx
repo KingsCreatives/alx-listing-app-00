@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { Geist, Geist_Mono } from "next/font/google";
-import Header from "@/components/layout/Header";
+import Hero from "@/components/common/Hero";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -15,7 +15,7 @@ const geistMono = Geist_Mono({
 export default function Home() {
   return (
      <div>
-      
+       <Hero/>
      </div>
   );
 }

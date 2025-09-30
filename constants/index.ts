@@ -1,5 +1,6 @@
 
 import { PropertyProps } from "@/interfaces";
+import { url } from "inspector";
 
 export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
   {
@@ -363,3 +364,5 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
     discount: ""
   }
 ];
+
+export const HERO_BACKGROUND = "/hero.png"
